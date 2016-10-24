@@ -31,10 +31,3 @@
  * KAIST 지능시스템연구실에서 진행하는 4S 프로젝트는 권호창이 기획한 연구 프로젝트의 일환으로 권혁태(@jehdeiah)가 주로 개발하였으며 유병국, 정석환, 정치훈이 기여하였습니다.
  * 이 프로젝트는 2013년 9월부터 2015년 1월까지 <https://4s-web.googlecode.com/> 에서 진행하던 것을 2016년 10월 마지막 스냅샷을 GitHub로 옮겨온 것입니다. 이에 따라 프로젝트 저장소가 SVN에서 Git으로 변경되었고 이전 SVN 변경이력은 유지하지 않습니다.
 
----
-
-## 위키 문서 목록
-
- * [README](./README) 
- * [DevelopersNote](./DevelopersNote) 
- * [DatastoreEntity](./DatastoreEntity)  
